@@ -12,6 +12,8 @@ Minimal example, this is a tab separated file:
 
 ## Metadata Headers
 
+These are _**optional**_, but recommended.
+
 Metadata headers begin `##` and should precede the column header, e.g.:
 
 ```
