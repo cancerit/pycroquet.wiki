@@ -29,6 +29,16 @@ All you are able to define anything you like here, although the above are recomm
 
 One exception is `library-type`, this can be used to enforce the validation of columns that can use the `|` separator, see below.
 
+### Meta data header for dual-guide
+
+To allow for the possibility of experimental error resulting in R1/R2 being swapped vs. the `sgrna_seqs` order in the library a dual-guide specific header has been defined.  To swap the order simply include:
+
+```
+##dual-orientation: R2_R1
+```
+
+Other values have no impact.
+
 ## Column header
 
 There are 4 required fields and 11 optional items
