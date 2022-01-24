@@ -56,5 +56,7 @@ Fields that indicate volume of data excluded for various reasons:
 
 ## merged_from
 
-...
+The complete statistics from files merged together are incorporated into this field in an array matching the order in the header for the `*.counts.tsv.gz`.
+
+Example can be seen [here](https://github.com/cancerit/pycroquet/blob/6198a419ebe7c697c98747a39674b90ad56af1c9/tests/data/merge/bob_1n2_lowcount.merged-stats.json#L12-L55).
 
