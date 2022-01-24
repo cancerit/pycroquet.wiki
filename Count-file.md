@@ -1,4 +1,4 @@
-The counts file (`*.counts.tsv.gz`) is based around the core minimal file as indicated [here](Guide-library-format).
+The counts file (`*.counts.tsv.gz`) is based around the minimal guide library file as indicated [here](Guide-library-format).
 
 `...` indicates data has been truncated.
 
