@@ -5,6 +5,7 @@ At present `pycroquet` only accepts single and dual guide libraries in this form
 Minimal example, this is a tab separated file:
 
 ```
+## library-type: single
 #id	sgrna_ids	sgrna_seqs	gene_pair_id
 0	a	ACGT	A~B
 1	x	ACGT	X~Y
@@ -12,7 +13,7 @@ Minimal example, this is a tab separated file:
 
 ## Metadata Headers
 
-These are _**optional**_, but recommended.
+All except `library-type` are _**optional**_, but recommended.
 
 Metadata headers begin `##` and should precede the column header, e.g.:
 
@@ -27,7 +28,11 @@ Metadata headers begin `##` and should precede the column header, e.g.:
 
 All you are able to define anything you like here, although the above are recommended.
 
-One exception is `library-type`, this can be used to enforce the validation of columns that can use the `|` separator, see below.
+The only exception is `library-type`, which is used in the validation of columns that can use the `|` separator, see below.  Values for `library-type` are currently:
+
+- single
+- dual
+- other
 
 ### Meta data header for dual-guide
 
