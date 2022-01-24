@@ -52,7 +52,7 @@ Fields that indicate volume of data excluded for various reasons:
 
 ## pair_classifications
 
-...
+Pair classification is only defined for dual-guide mode.  Details can be found [here](https://github.com/cancerit/pycroquet#statistic-file-extension).
 
 ## merged_from
 
