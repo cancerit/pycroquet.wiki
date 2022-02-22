@@ -5,7 +5,7 @@ At present `pycroquet` only accepts single and dual guide libraries in this form
 Minimal example, this is a tab separated file:
 
 ```
-## library-type: single
+##library-type: single
 #id	sgrna_ids	sgrna_seqs	gene_pair_id
 0	a	ACGT	A~B
 1	x	ACGT	X~Y
