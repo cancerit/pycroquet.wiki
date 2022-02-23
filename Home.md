@@ -8,3 +8,7 @@ Landing page for documentation that may be updated between releases.
 
 - [Count file](Count-file)
 - [Statistics file](Statistics-file)
+
+### Dual-only
+
+- [Query class file](Query-class-file)
