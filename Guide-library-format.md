@@ -26,7 +26,7 @@ Metadata headers begin `##` and should precede the column header, e.g.:
 ##gene-build-version: 103
 ```
 
-All you are able to define anything you like here, although the above are recommended.
+You are able to define anything you like here, although the above are recommended.
 
 The only exception is `library-type`, which is used in the validation of columns that can use the `|` separator, see below.  Values for `library-type` are currently:
 
@@ -36,7 +36,7 @@ The only exception is `library-type`, which is used in the validation of columns
 
 ### Meta data header for dual-guide
 
-To allow for the possibility of experimental error resulting in R1/R2 being swapped vs. the `sgrna_seqs` order in the library a dual-guide specific header has been defined.  To swap the order simply include:
+To allow for R1/R2 to be in a different order to the `sgrna_seqs` in the library, a dual-guide specific header has been defined.  To swap the order simply include:
 
 ```
 ##dual-orientation: R2_R1
