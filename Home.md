@@ -32,4 +32,8 @@ In the case of single guide the best mapping is linked back to the guide details
 
 ### Dual guide
 
---- in progress ---
+Each query of the pair is mapped independently, retaining the mappings with the best score (possible to have a set of mappings with same score).
+
+The mapping set of each query pair is compared vs the guide pairs to identify any matching sets.
+
+Detailing this in prose or pseudo-code is not really helpful, the actual code is more appropriate.  This function only deals with the classification process: [pycroquet.dualguide.classify_read_pair](https://github.com/cancerit/pycroquet/blob/1.5.1/pycroquet/dualguide.py#L177-L274) (v1.5.1)
